@@ -27,7 +27,9 @@ def throw_dice(
     """Throw a number of dice and return the individual results."""
     import random
 
-    return [random.randint(1, 6) for _ in range(number_of_dice)]
+    result = [random.randint(1, 6) for _ in range(number_of_dice)]
+    print(result)
+    return result
 
 
 app = mcp.streamable_http_app()
